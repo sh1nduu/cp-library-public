@@ -97,6 +97,21 @@ triggers = ["divisors_from_factors"]
 provides = ["divisors_from_factors"]
 source = "items/divisors_from_factors.rs"
 
+[[item]]
+id = "rle"
+label = "rle"
+triggers = ["rle"]
+provides = ["rle"]
+source = "items/rle.rs"
+
+[[snippet]]
+id = "rle_call"
+label = "run-length encode a slice"
+description = "Return (value, count) pairs for consecutive equal elements"
+prefixes = ["crle"]
+body = "let ${1:runs} = rle(${2:&s});$0"
+dependencies = ["rle"]
+
 [[snippet]]
 id = "prime_factors_call"
 label = "factorize by trial division"
